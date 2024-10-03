@@ -283,7 +283,24 @@
                       <h1 class="text-2xl font-semibold">Select Your Seat</h1>
                       </div>
                     <table class="table inter">
-                  </div>
+                      <thead class="border-dashed border-b-2">
+                        <tr class="text-black">
+                          <th>Seat <span id="add-Seat" class="text-[#1DD100] text-lg"></span></th>
+                          <th>Class</th>
+                          <th>Price</th>
+                        </tr>
+                      </thead>
+                      <tbody id="append" class="border-b-2">
+                      </tbody>
+                    </table>
+                    <!-- table end --> 
+                    <div class="inter space-y-3">
+                      <div class="flex justify-between font-medium text-black">
+                        <p>Total Price</p>
+                        <p>BDT <span id="Total-price"></span></p>
+                      </div>
+                      <div>
+                        <span id="show-discount" class="text-red-500" ></span>
                   </div>
                 </div>
               </div>
