@@ -34,3 +34,21 @@ function setTotalSeatNumber() {
   const newNumber = initialNumber - 1;
   const newSeat = 40 - newNumber;
   setElementValue("initial-total-seat", newNumber);
+  setElementValue("add-Seat", newSeat);
+}
+// Append Function
+function append(element) {
+  const getID = getElement("append");
+  const tr = document.createElement("tr");
+  const td1 = document.createElement("td");
+  td1.textContent = element;
+  getID.appendChild(tr);
+  tr.appendChild(td1);
+
+  const td2 = document.createElement("td");
+  td2.textContent = "Economy";
+  tr.appendChild(td2);
+
+  const td3 = document.createElement("td");
+  td3.textContent = 550;
+  tr.appendChild(td3);
