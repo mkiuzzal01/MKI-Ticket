@@ -52,3 +52,11 @@ function append(element) {
   const td3 = document.createElement("td");
   td3.textContent = 550;
   tr.appendChild(td3);
+}
+//Error massage function
+function massage(element,content){
+    const getID = getElement(element);
+    const p = document.createElement('p');
+    p.textContent = content;
+    getID.appendChild(p);
+    return content;
