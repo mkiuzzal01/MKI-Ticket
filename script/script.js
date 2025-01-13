@@ -60,3 +60,10 @@ function massage(element,content){
     p.textContent = content;
     getID.appendChild(p);
     return content;
+}
+
+// Total Price function
+let price = 0; 
+function totalPrice() {
+    price += 550;
+    const TotalPrice = setElementValue('Total-price', price);
