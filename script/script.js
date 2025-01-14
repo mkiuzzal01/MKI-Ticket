@@ -67,3 +67,16 @@ let price = 0;
 function totalPrice() {
     price += 550;
     const TotalPrice = setElementValue('Total-price', price);
+    const GrandTotalPrice = setElementValue('Grand-Total', price);
+}
+
+//Apply coupon function
+function applyBtn(){
+    const getID = getElement('input-felid').value;
+    const lowerCase = getID.toLowerCase();
+    if (lowerCase === 'new15'){
+      const getID = getElementValue('Grand-Total');
+      const discount = (getID * 15)/100;
+      massage('show-discount','Discount'+' '+'Price'+' '+discount)
+    }
+}
