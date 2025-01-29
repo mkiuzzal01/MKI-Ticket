@@ -78,5 +78,15 @@ function applyBtn(){
       const getID = getElementValue('Grand-Total');
       const discount = (getID * 15)/100;
       massage('show-discount','Discount'+' '+'Price'+' '+discount)
+      const discountPrice = getID - discount;
+      setElementValue('Grand-Total', discountPrice);
+      const Element = getElement('hide');
+      Element.classList.add('hidden');
+      
+    }else if (lowerCase === 'couple 20'){
+      const getID = getElementValue('Grand-Total');
+      const discount = (getID * 20)/100;
+      massage('show-discount','Discount'+' '+'Price'+' '+discount)
+      const discountPrice = getID - discount;
     }
 }
