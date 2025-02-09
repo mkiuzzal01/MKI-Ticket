@@ -96,3 +96,25 @@ function applyBtn(){
       massage('show-discount', 'Invalid coupon code!');
     }
 }
+
+// Add event listener during initialization
+document.addEventListener("DOMContentLoaded", function () {
+  seatList();
+});
+
+// Define the seatList function
+function seatList() {
+  const list = document.getElementById("seat-list");
+  const listItems1 = list.children[0].children;
+  const listItems2 = list.children[1].children;
+  const seats = [];
+
+  for (const seat of listItems1) {
+    seats.push(seat.innerText);
+  }
+  for (const seat of listItems2) {
+    seats.push(seat.innerText);
+  }
+
+  
+}
