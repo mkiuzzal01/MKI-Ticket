@@ -117,4 +117,22 @@ function seatList() {
   }
 
   
+  const limit = [];
+  document.addEventListener("click", function (event) {
+    const selected = event.target.innerText.trim();
+    
+// When seat selected and number submitted then this button is enable
+    document.getElementById('phone').addEventListener('keyup',function(even){
+        const inputFelid = even.target.value;
+        const convertInputFelid = parseInt(inputFelid);
+        console.log(convertInputFelid);
+
+        if (!isNaN(convertInputFelid) && typeof convertInputFelid === 'number' && selected){
+         const submitBtn = getElement('submit');
+         submitBtn.removeAttribute("disabled");
+        }else{
+            btn.setAttribute("disabled", true);
+          }
+  })
+  });
 }
