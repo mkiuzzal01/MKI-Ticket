@@ -134,5 +134,15 @@ function seatList() {
             btn.setAttribute("disabled", true);
           }
   })
+
+//when coupon apply Available
+  
+const btn = getElement('btn-disable');
+if (limit.length >= 4){
+  btn.removeAttribute("disabled");
+}else{
+  btn.setAttribute("disabled", true);
+}
+
   });
 }
