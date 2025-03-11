@@ -144,5 +144,19 @@ if (limit.length >= 4){
   btn.setAttribute("disabled", true);
 }
 
+//set background color and set number updated
+    if (seats.includes(selected)) {
+      if (limit.length < 4) {
+        if (!limit.includes(selected)) {
+          limit.push(selected);
+          setTotalSeatNumber();
+          setBackgroundColor(selected);
+          append(selected);
+          totalPrice();
+        } else {
+            massage('massage','This Seat Already Booked');
+        }
+      }
+    }
   });
 }
