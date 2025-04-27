@@ -13,3 +13,6 @@ An interactive bus ticket booking web application built with HTML, Tailwind CSS,
 - `script/script.js` — Seat selection state, pricing, coupon logic, and validation
 - `style/style.css` — `Raleway` and `Inter` font utilities
 - `images/` — Seat icons, banners, and coupon graphics
+
+## Run Locally
+Open `index.html` in any modern web browser.
